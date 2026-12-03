@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-17T09:07:41.819Z",
+  "exportedAt": "2026-12-03T02:55:31.414Z",
   "projects": [
     {
       "icon": "📖",
@@ -170,6 +170,11 @@
           "id": "u_mu89bgaz_x1tl",
           "name": "彩绘",
           "text": "彩色素描风格，面部用黑白"
+        },
+        {
+          "id": "u_mx6ypoja_f5ft",
+          "name": "无头三视图",
+          "text": "画面比例 4:3 ，干净浅灰白色纯色背景，拼接构图:画面左侧是大幅脸部特写，中间是同一个人物的无头全身像，颈部平整截断，无头，从肩膀到脚。画面右侧是同一人物的无头背面照，无头，从肩膀到脚。光影色调完全统一。超高清，8K，锐利对焦，干净背景。国漫3d风格，最高画质，杰作，超精细，干净棚拍光线。"
         }
       ],
       "sites": []
@@ -710,10 +715,10 @@
       "name": "功能",
       "prompts": [
         {
+          "fav": true,
           "id": "u_mwkgy6pf_pe43",
           "name": "https://token.sensenova.cn/v1",
-          "text": "E=mayacd32\n          sk-9CLqd3eYMU4Ej6nuHBtWfqIDKM6gENbx     \n    mayacd32345\n          sk-BLo6wOL8rukCTdPtIlmWYyDmeWL3LZqK\nC=mayacd323\n          sk-7isYHypWeWKvvRLjCylJom44gEf6QzGh\nS=mayacd32263\n          sk-QMZKRmClLjRyslowUuAIOzG8eByEZMdx         \n    mayacd3234\n          sk-86SeWrOQHjqbZwLoZBkd1zrYmKGIyuR8",
-          "fav": true
+          "text": "E=mayacd32\n          sk-9CLqd3eYMU4Ej6nuHBtWfqIDKM6gENbx     \n    mayacd32345\n          sk-BLo6wOL8rukCTdPtIlmWYyDmeWL3LZqK\nC=mayacd323\n          sk-7isYHypWeWKvvRLjCylJom44gEf6QzGh\nS=mayacd32263\n          sk-QMZKRmClLjRyslowUuAIOzG8eByEZMdx         \n    mayacd3234\n          sk-86SeWrOQHjqbZwLoZBkd1zrYmKGIyuR8"
         },
         {
           "id": "u_func7",
